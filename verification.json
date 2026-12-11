@@ -1,0 +1,98 @@
+{
+  "seal": {
+    "pdf_sha256": "fefe0770c65e0c943196ffce7768c675af49d1323ba2c905fd87824c49464f0e",
+    "source_zip_sha256": "334ecbdcb8fbbec4b81b769f82f93f5c221985d94e44e4f2be5eb7ef82c43c61",
+    "proof_zip_sha256": "8261f7abfd4295e8e45128e070d38af20700a20fb41da50492b3e92314a11859",
+    "manuscript_sha256": "0325252a5476ab9243b9c9bf9fd2852bee03f234d39d5abe98be8248825431fd",
+    "supplement_manifest_sha256": "207ee103c98e1e3bf3e63345e80abc6002df3c3e6efcab5d85512d5677ae28c1",
+    "hashed_supplement_files": 2491,
+    "supplement_bytes": 296364861
+  },
+  "sealed_replay": {
+    "paper": {
+      "pdf_sha256": "fefe0770c65e0c943196ffce7768c675af49d1323ba2c905fd87824c49464f0e",
+      "main_tex_sha256": "0325252a5476ab9243b9c9bf9fd2852bee03f234d39d5abe98be8248825431fd",
+      "pdf_identical": true
+    },
+    "integer": {
+      "five_paths": 552,
+      "five_row_sets": 276,
+      "six_inputs": 151536,
+      "six_refutation": {
+        "variables": 1185,
+        "inputs": 151536,
+        "proved": 397847,
+        "references": 55105533,
+        "unit_propagations": 54707686,
+        "already_satisfied": 0,
+        "final_empty_clause": 549383
+      },
+      "upper_labels": 144,
+      "upper_multiplicities": {
+        "18": 3,
+        "4": 6,
+        "8": 3,
+        "2": 12,
+        "3": 6
+      }
+    },
+    "kernel": {
+      "version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+      "matched_local_sources": 2461,
+      "recompiled_modules": [
+        "Deletion",
+        "Bounds",
+        "PaperReview"
+      ],
+      "imported_component_objects": {
+        "Four.olean": "42548cce53efa287ad772a9d6de7c7c668b03200b819324a6cc3ea717953a52c",
+        "Small.olean": "6fcffbf5b098903e1b70a144f592d470ed27cc9961a12f38a77a13b334ba5d3f",
+        "Six.olean": "0a5372c98d2c480d99890b2f05656230cc1a27089beec447fc3da234b7ba1a65",
+        "Height/Seed.olean": "cc4febd8cf6f7553a2161441586be48fa56a62c0686409dfdf9d659ae4ae0d3d"
+      },
+      "combined_object_identical": true,
+      "axioms": {
+        "PaperReview.main": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "PaperReview.bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "source_zip_sha256": "334ecbdcb8fbbec4b81b769f82f93f5c221985d94e44e4f2be5eb7ef82c43c61",
+    "proof_zip_sha256": "8261f7abfd4295e8e45128e070d38af20700a20fb41da50492b3e92314a11859"
+  },
+  "supplementary_tree": {
+    "mode": "full rooted",
+    "input_sha256": "34e3e9b56872f2bb12d67e6976bb0c90001c11911f06cc39b7aab06e54c00f33",
+    "complete_combinatorial_paths": 23612936,
+    "counts": {
+      "visited": 163349,
+      "nonzero_cut": 216590,
+      "strict_cut": 145624
+    },
+    "terminal_paths": 136,
+    "dihedral_classes": 12
+  },
+  "scope": "The underlying proof components have archived source-only builds. For this edition every shipped local Lean module was matched to an audited source. Deletion, Bounds and the two-statement paper check were compiled in a new directory against the authenticated component objects. The independently implemented finite checkers were run on the extracted supplement.",
+  "assessment_lean_sha256": "8e514e2ffea5fef52652328126d7f04f21923848fe3d824c44f51b2238c296ce",
+  "completed_utc": "2026-12-11T08:34:52.624263+00:00",
+  "pages": {
+    "count": 6,
+    "poppler_dpi": 115,
+    "bookmarks": 10,
+    "rendered_page_sha256": [
+      "36514645cc6580a802dd4e279b53cc8c814bb474b7f6dd77cc39b771faf4e750",
+      "f04ca6768919e8080614357106e54a2d6878ba05f058f9642bcb08583d6d2bca",
+      "01ea4af7f9d1834e522ec2e550306f1f4fc70f193ddbd1565d880302b3f4faf3",
+      "966392f290cd1b798d4fe516e0893773d2221a784154f3752813e7f7291c0ed5",
+      "a8f60b3489a449c4844cf8878fcf4f13a0565ff97488aa3059cc655d38c200f5",
+      "f33b7745680f7501a142a9ab35af12603c49a5f1063e896e5b5d23f20e75cb62"
+    ]
+  }
+}
