@@ -3,7 +3,8 @@
 Formal Lean 4 verification overview and proof supplement release for the paper:
 
 > **Lonely directions among five and six rational plane vectors**  
-> Jiarui Xu (Zhejiang University)
+> Jiarui Xu (Zhejiang University)  
+> Preprint: [HAL (hal-05904647)](https://hal.science/view/index/docid/5904647)
 
 ## Download the Proof Supplement (`v1.0`)
 
