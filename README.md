@@ -1,21 +1,24 @@
-# Lonely Directions Among Five and Six Rational Plane Vectors
+# Lonely directions among five and six rational plane vectors
 
-Formal Lean 4 verification overview and proof supplement release for the paper:
+Jiarui Xu (Zhejiang University). *Lonely directions among five and six rational plane vectors*. HAL preprint, `hal-05904647`.
 
-> **Lonely directions among five and six rational plane vectors**  
-> Jiarui Xu (Zhejiang University)  
-> Preprint: [HAL (hal-05904647)](https://hal.science/view/index/docid/5904647)
+## Download the proof supplement
 
-## Download the Proof Supplement (`v1.0`)
+Download [`proof-supplement.zip`](https://github.com/kryptonite309/lonely-directions-five-six/releases/download/v1.0/proof-supplement.zip) (282.6 MiB) from **Assets** on the [v1.0 release page](https://github.com/kryptonite309/lonely-directions-five-six/releases/tag/v1.0). GitHub’s **Source code (zip)** and **Source code (tar.gz)** contain the repository snapshot only. Neither includes the full proof supplement.
 
-Because the complete formal proof and Boolean/algebraic certificate archive (`proof-supplement.zip`, 282.6 MB, containing 2,461 Lean 4.19.0 modules, the 151,536-clause CNF/LRAT certificate, `check_rup.cpp`, `reproduce.py`, and kernel audits) exceeds Git's per-file storage limits, the exact byte-frozen archive is distributed as a **GitHub Release asset**:
+Before extraction, compare the archive’s SHA-256 with `seal.proof_zip_sha256` in [`verification.json`](verification.json).
 
-- **Release page**: https://github.com/kryptonite309/lonely-directions-five-six/releases/tag/v1.0
-- **Archive**: `proof-supplement.zip`
-- **SHA-256**: `8261f7abfd4295e8e45128e070d38af20700a20fb41da50492b3e92314a11859`
+```text
+8261f7abfd4295e8e45128e070d38af20700a20fb41da50492b3e92314a11859
+```
 
-## Repository Contents
+The [verification guide](proof-README.md) gives the checksum command, the locations of the Lean declarations and certificates, and the steps for independent replay and a full kernel rebuild. Run the replay commands from the extracted directory containing `reproduce.py`, `modules.json` and `manifest.json`.
 
-- [`PaperReview.lean`](PaperReview.lean): One-page summary of the top-level Lean 4 declarations corresponding to Theorem 1 (`SmallSweep.five_has_lonely`, `Six.six_has_lonely`) and Corollary 2 (`Cardinality.least_in_interval`), together with `#print axioms`.
-- [`proof-README.md`](proof-README.md): Complete mapping of manuscript assertions to Lean modules and step-by-step instructions for running `reproduce.py` (arithmetic/C++ replay and full Lean 4.19.0 `--trust=0` kernel rebuild).
-- [`verification.json`](verification.json): Recorded replay and kernel-audit verification summary (only `propext`, `Classical.choice`, and `Quot.sound` are used).
+## Statements and evidence
+
+[`PaperReview.lean`](PaperReview.lean) imports `Bounds` from the supplement and gives the two statements below, each with a `#print axioms` command.
+
+- **Theorem 1** (`PaperReview.main`). Every spanning family of five or six nonzero rational plane vectors, pairwise distinct up to sign, has a lonely indexed label.
+- **Corollary 2** (`PaperReview.bound`). The least size $m$ of a counterexample satisfies $7 \le m \le 12$. The supplement leaves sizes seven through eleven open.
+
+The archive contains 2,461 local Lean 4.19.0 modules, the computational certificates, independent checkers and historical build audits. The [verification record](verification.json) documents the checks performed on the sealed edition.
